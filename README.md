@@ -1,6 +1,6 @@
 # Hi, I'm Angela Schlesinger
 
-I am an earthquake seismologist in training working at [Ocean Networks Canada](https://oceannetworks.ca/) in Victoria, British Columbia.
+I am an marine seismologist working at [Ocean Networks Canada](https://oceannetworks.ca/) in Victoria, British Columbia.
 
 My work combines active ocean-bottom seismology, acoustic soundscape modelling, and inverse theory to investigate ocean and seismic processes.
 
