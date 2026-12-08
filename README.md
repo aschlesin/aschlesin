@@ -20,6 +20,13 @@ My work combines active ocean-bottom seismology, acoustic soundscape modelling, 
 - [api-tutorial](https://github.com/aschlesin/api-tutorial) - a hands-on course for ONC APIs and client libraries
 - [NV_Seismic_Data_Availability](https://github.com/aschlesin/NV_Seismic_Data_Availability) - querying Earthscope seismic data availability
 
+## Gists
+
+- [GeHydrophone_Information_Data.ipynb](https://gist.github.com/aschlesin/ba9bcd366b355e32883ca962b60044dd)
+- [Create a stationXML from RESP files](https://gist.github.com/aschlesin/dda0c4b0c0df9375850e4a06adceb309)
+- [Obtain 15 min BPR data from Oceans3.0](https://gist.github.com/aschlesin/588f415c516be8f929659bfd8018148e)
+- [Quick_ONC_Detection_Analysis.ipynb](https://gist.github.com/aschlesin/1ce923de029249a564f9f32740b2b181)
+
 ## Tools
 
 Python, Jupyter Notebooks, Vue 3, Vite, Streamlit, Git, and scientific data formats such as MiniSEED.
