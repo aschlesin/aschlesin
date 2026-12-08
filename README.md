@@ -34,4 +34,4 @@ Python, Jupyter Notebooks, Vue 3, Vite, Streamlit, Git, and scientific data form
 ## Connect
 
 - [Ocean Networks Canada](https://oceannetworks.ca/)
-- [GitHub](https://github.com/aschlesin)
+- [Ocean Netowrks Canada GitHub] (https://github.com/OceanNetworksCanada)
