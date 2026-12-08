@@ -2,7 +2,7 @@
 
 I am an marine seismologist working at [Ocean Networks Canada](https://oceannetworks.ca/) in Victoria, British Columbia.
 
-My work combines active ocean-bottom seismology, acoustic soundscape modelling, and inverse theory to investigate ocean and seismic processes.
+My work combines active ocean-bottom seismology, bottom pressure recorder data, and acoustics to investigate ocean and seismic processes.
 
 ## What I work on
 
